@@ -1,0 +1,181 @@
+.body1{
+background-image: url(fond_home.png);
+background-repeat: no-repeat; /* Empêche l'image de se répéter */
+background-attachment: scroll; /* L'image reste fixe lors du défilement */
+background-position: center -50px; /* centre horizontalement, décale verticalement */
+max-width: 1920px;
+max-height: 1080px;
+margin: auto;
+overflow-y: hidden; /* empêche le scroll vertical */
+}
+
+.titre{
+    fill: rgb(72, 0, 72); /* Couleur du texte */
+    position: relative; /*met le texte à la position innitiale, donc en haut a gauche*/
+    font-size: 40px;/*taille de la police*/
+    text-align: center;
+    font-family: "Ingrid Darling", cursive; /*police d'écriture*/
+}
+
+.sous-titre{
+    fill: rgb(48, 0, 48); /*couleur du titre*/
+    position: relative; /*met le texte à la position innitiale, donc en haut a gauche*/
+    font-size: 8px;/*taille de la police*/
+    text-align: center;
+    font-family: "IM Fell English SC", serif; /*police d'écriture*/
+}
+
+.bouton1{
+    background-color: rgb(240, 114, 65); /* Couleur de fond du bouton */
+    color: rgb(72, 0, 72); /* Couleur du texte */
+    font-family: "IM Fell English SC", serif; /*police d'écriture*/
+    padding: 25px 25px; /* Taille du bouton (espace autour du texte) */
+    border: none; /* Retire la bordure par défaut */
+    border-radius: 30px; /* Coins légèrement arrondis, enlève ou ajuste pour des coins plus carrés */
+    font-size: 25px; /* Taille du texte */
+    cursor: pointer; /* Change le curseur en main quand on survole */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Petite ombre pour donner du relief */
+    position: relative;
+    margin-left: 815px;
+    top: 690px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 30px; /* Taille de la flèche */
+    color: rgb(255, 123, 0); /* Couleur de la flèche */
+    background-color: rgba(0, 0, 0, 0.5); /* Fond transparent avec un peu de noir */
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.body2{
+background-image: url(fond.png);
+background-repeat: no-repeat; /* Empêche l'image de se répéter */
+background-attachment: fixed; /* L'image reste fixe lors du défilement */
+}
+
+p1{
+    display: inline-block;
+    padding: 10px 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none; /* Enlève le soulignement */
+    position: relative; /*met le texte à la position innitiale, donc en haut a gauche*/
+    margin-left: 360px;
+    top: -65px;
+    font-size: 30px;/*taille de la police*/
+    font-family: "IM Fell English SC", serif; /*police d'écriture*/
+}
+
+
+
+
+
+
+/* La barre reste collée en haut de l'écran pendant le défilement. */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fff;
+  transition: box-shadow 0.2s;
+}
+
+/* Ajoutée par le JavaScript dès que la page défile. */
+.site-header.scrolled {
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.12);
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+}
+
+.nav-logo {
+  font-weight: 700;
+  color: #25737d;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-links a {
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+  color: #333;
+  text-decoration: none;
+}
+
+section {
+  min-height: 80vh;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  /* Laisse la place de la barre quand on arrive sur une ancre. */
+  scroll-margin-top: 4rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.site-header {
+  position: relative;
+  padding: 0.5rem 1.5rem;
+  background: #f07241;
+}
+
+.nav_home{
+  display: block;
+  width: 40px;
+  height: auto;
+}
+
+.nav_list{
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav_link {
+  font-variant: small-caps;
+  font-size: 23px;
+  color: #300030;
+  text-decoration: none;
+
+
+}
+
+footer{
+    background-color: rgb(0, 0, 0, 0.2);
+    background-size: cover ;
+    height: 50px;
+}
